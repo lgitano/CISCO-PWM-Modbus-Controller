@@ -7,7 +7,7 @@ Firmware for the **Arduino Nano** controller as well as **PyQt / QtVCP** user in
 ```text
 Software/
 ├── Arduino/    # Arduino Nano firmware (31 kHz Buck-PWM, NTCs, ADM1041 I²C, Modbus RTU)
-└── qqt/        # Standalone PyQt5 GUI & LinuxCNC QtVCP panel files for QtDragon
+└── pyqt/        # Standalone PyQt5 GUI & LinuxCNC QtVCP panel files for QtDragon
 ```
 
 ## Quick Overview
