@@ -1,1 +1,7 @@
+Changelog:
 
+- fixed wrong orientation of J15: rotated 180° and reordered local traces
+- minor adjustments: 
+-- changed value of R14 to 1k
+-- changed value of C9 + C10 to 35V
+-- changed value of C11 to 50V
